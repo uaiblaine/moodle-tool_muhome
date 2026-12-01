@@ -25,9 +25,7 @@
 $string['cachedef_mypages'] = 'Cache das páginas iniciais do usuário';
 $string['cohort_usage_page'] = 'Páginas iniciais visíveis para os membros do coorte';
 $string['cohortvisible'] = 'Visível para coortes';
-$string['currentcontextonly'] = 'Excluir subcategorias';
 $string['edit_mode_hint'] = 'Ative o _Modo de edição_ para começar a adicionar blocos e personalizar esta página inicial personalizada.';
-$string['error_nopages'] = 'Nenhuma página encontrada';
 $string['guestvisible'] = 'Visível para visitantes';
 $string['hiddenafter'] = 'Oculto depois de';
 $string['hiddenbefore'] = 'Oculto antes de';
@@ -53,6 +51,7 @@ $string['page_update'] = 'Configurar página';
 $string['page_url'] = 'URL da página';
 $string['page_url_copy'] = 'Copiar a URL da página para a área de transferência';
 $string['pages'] = 'Páginas';
+$string['pagesearch'] = 'Pesquisar páginas';
 $string['pluginname'] = 'Páginas iniciais personalizadas';
 $string['privacy:metadata'] = 'O plugin Páginas iniciais personalizadas não armazena nenhum dado pessoal';
 $string['setting_addmenu'] = 'Adicionar menu de páginas iniciais adicionais';
